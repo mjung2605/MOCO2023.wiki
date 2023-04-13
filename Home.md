@@ -9,16 +9,6 @@ Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Or
 # Wireframes
 <img width="390" alt="start" src="https://user-images.githubusercontent.com/116002806/231769092-2769f3a2-2458-4ef1-aaf2-e679774c3255.png">
 
-
-![wireframes](https://user-images.githubusercontent.com/116002806/231770627-f8186cb4-5daf-41f3-a30f-28507393d1e7.jpg)
-
-![wireframes2](https://user-images.githubusercontent.com/116002806/231770648-c826a0c3-db77-4a41-8f03-44bda271e4eb.jpg)
-
-![wireframes3](https://user-images.githubusercontent.com/116002806/231770665-7d576dff-6ac1-4311-9275-a1547d7da01c.jpg)
-
-
-
-
 <img width="390" alt="gesucht-ueberblick" src="https://user-images.githubusercontent.com/116002806/231769142-d50785bd-d709-420e-9e37-2a85bf6c41b1.png">
 
 <img width="390" alt="gefunden-ueberblick" src="https://user-images.githubusercontent.com/116002806/231769202-3681e702-a968-4e0b-a2fd-03e98736e595.png">
@@ -26,9 +16,13 @@ Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Or
 <img width="390" alt="plus" src="https://user-images.githubusercontent.com/116002806/231769239-ab7331fb-83f5-41f6-b0bd-a819a7cfd152.png">
 
 <img width="390" alt="gefunden-hinweis" src="https://user-images.githubusercontent.com/116002806/231769268-27edc1bc-1204-413d-a8e1-6d9d86df872b.png">
+
 <img width="390" alt="gesucht-hinweis" src="https://user-images.githubusercontent.com/116002806/231769271-17eafe4d-7461-4430-9a6d-280b6d66c5dc.png">
 
 <img width="390" alt="gesucht-insert" src="https://user-images.githubusercontent.com/116002806/231769313-b02bee26-f8e4-4255-b90a-13351d32ab90.png">
+
 <img width="390" alt="gefunden-insert" src="https://user-images.githubusercontent.com/116002806/231769322-f9df8efc-487f-4c74-a1be-b7755486a35d.png">
+
 <img width="390" alt="chat" src="https://user-images.githubusercontent.com/116002806/231769354-1616ef98-b441-47af-a828-764b049b43b6.png">
+
 <img width="390" alt="user-ueberblick" src="https://user-images.githubusercontent.com/116002806/231769359-d86fde98-230a-4ca7-af4e-41bab2e1dde0.png">
