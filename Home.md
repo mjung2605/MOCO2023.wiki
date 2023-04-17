@@ -28,4 +28,5 @@ Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Or
 <img width="390" alt="user-ueberblick" src="https://user-images.githubusercontent.com/116002806/231769359-d86fde98-230a-4ca7-af4e-41bab2e1dde0.png">
 
 # Projektdokumentation
-[Overleaf document](https://www.overleaf.com/9757279371tzjfdgwntnwx)
+Link to edit: [Overleaf document](https://www.overleaf.com/9757279371tzjfdgwntnwx)
+Link to view: [Overleaf doc](https://www.overleaf.com/read/pxhftqtzsydy)
