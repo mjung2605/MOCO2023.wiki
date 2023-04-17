@@ -29,7 +29,9 @@ Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Or
 
 # Projektdokumentation
 Link to edit: [Overleaf document](https://www.overleaf.com/9757279371tzjfdgwntnwx)
-Link to view: [Overleaf document read only](https://www.overleaf.com/read/pxhftqtzsydy) //
+
+Link to view: [Overleaf document read only](https://www.overleaf.com/read/pxhftqtzsydy)
+
 Vorlagen:
 1. [ACM Primary Article Template](https://www.acm.org/publications/proceedings-template)
 2. [konkretes ACM Overleaf Template](https://www.overleaf.com/latex/templates/acm-conference-proceedings-primary-article-template/wbvnghjbzwpc)
