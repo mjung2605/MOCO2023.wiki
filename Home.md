@@ -29,4 +29,4 @@ Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Or
 
 # Projektdokumentation
 Link to edit: [Overleaf document](https://www.overleaf.com/9757279371tzjfdgwntnwx)
-Link to view: [Overleaf doc](https://www.overleaf.com/read/pxhftqtzsydy)
+Link to view: [Overleaf document read only](https://www.overleaf.com/read/pxhftqtzsydy)
