@@ -6,6 +6,8 @@ Falls etwas auf dem Gelände verloren wurde, ist es auch möglich, das Objekt un
 
 Gesuchte sowie gefundene Dinge werden kompakt mit Bildern, Name/Objekttyp und Ort aufgeführt. So können z.B. suchende Nutzer leicht erkennen können, ob ihr verlorener Gegenstand schon gefunden wurde.
 
+Die Nutzer legen zum Verwenden der App ein Profil an und können darüber die von ihnen gefundenen oder gesuchten Fundsachen verwalten.
+
 # Wireframes
 <img width="390" alt="start" src="https://user-images.githubusercontent.com/116002806/231769092-2769f3a2-2458-4ef1-aaf2-e679774c3255.png">
 
